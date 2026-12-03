@@ -11,7 +11,7 @@ Full-stack web developer and Informatics student at UPH based in Banten, Indones
 - **[Potokuadrat](https://github.com/repyh/potokuadrat)** — Self-hosted client photo gallery backed by Google Drive, built with Next.js, PostgreSQL, and Drizzle ORM.
 - **[Railgun](https://github.com/railgun-discord/railgun)** — Visual node-based desktop application for building Discord bots without boilerplate.
 - **Pikacord** — Pokémon adventure & battle Discord bot powered by `discord.js`, `@pkmn/sim`, Canvas, and MongoDB.
-- **Pikacord Website** — Web companion, Pokédex, and battle interface built with Next.js, NextAuth, and MongoDB.
+- **[Pikacord Website](https://pikacord.repyh.my.id)** — Web companion, Pokédex, and battle interface built with Next.js, NextAuth, and MongoDB.
 
 ---
 
