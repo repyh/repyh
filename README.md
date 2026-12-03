@@ -1,42 +1,32 @@
-<div align="center">
+### Hi, I'm Chris
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=30&duration=3000&pause=1000&color=3F51B5&center=true&vCenter=true&width=435&lines=Hey+there!+%F0%9F%91%8B+I'm+Repyh;Fullstack+Developer;Based+in+Indonesia;UI%2FUX+Enthusiast" alt="Typing SVG" />
+Full-stack web developer and Informatics student at UPH based in Banten, Indonesia — building web apps, mobile/desktop tools, and Go utilities.
 
-<h3>A passionate Fullstack Developer from Indonesia 🇮🇩</h3>
+---
 
-<p>
-  <a href="https://repyh.com">
-    <img src="https://img.shields.io/badge/Portfolio-repyh.com-blue?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
-  </a>
-  <a href="mailto:christianoroh9@gmail.com">
-    <img src="https://img.shields.io/badge/Email-christianoroh9%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-</p>
+### Projects
 
-<br/>
+- **[Open OjekKit](https://github.com/open-ojekkit)** *(in development)* — Open-source ride-hailing kit with a TypeScript/Hono backend and a Flutter mobile app.
+- **[SAKSI](https://github.com/repyh/saksi)** — Civic-tech platform for road infrastructure budget cross-auditing and citizen reporting in Kota Tangerang *(MIA 2026 Web in Action Top 10 Finalist)*.
+- **[Potokuadrat](https://github.com/repyh/potokuadrat)** — Self-hosted client photo gallery backed by Google Drive, built with Next.js, PostgreSQL, and Drizzle ORM.
+- **[Railgun](https://github.com/railgun-discord/railgun)** — Visual node-based desktop application for building Discord bots without boilerplate.
+- **Pikacord** — Pokémon adventure & battle Discord bot powered by `discord.js`, `@pkmn/sim`, Canvas, and MongoDB.
+- **Pikacord Website** — Web companion, Pokédex, and battle interface built with Next.js, NextAuth, and MongoDB.
 
-<h3> Projects</h3>
-<p align="center">
-  <a href="https://github.com/repyh/typego">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=repyh&repo=typego&theme=dracula&bg_color=0d1117&hide_border=true&include_all_commits=true" />
-  </a>
-  <a href="https://github.com/railgun-discord/railgun">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=railgun-discord&repo=railgun&theme=dracula&bg_color=0d1117&hide_border=true" />
-  </a>
-</p>
+---
 
-<br/>
+### Tech Stack
 
-<div align="center">
-  <a href="https://github.com/repyh">
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=repyh&show_icons=true&line_height=27&count_private=true&theme=dracula&hide_border=true&bg_color=0d1117" alt="repyh's github stats" />
-  </a>
-  <a href="https://github.com/repyh">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=repyh&hide=html&theme=dracula&hide_border=true&layout=compact&bg_color=0d1117" alt="repyh's top languages" />
-  </a>
-</div>
+- **Languages:** TypeScript, JavaScript, Go, Dart, Python, C++, C#, Kotlin, Lua, SQL
+- **Web, Mobile & Desktop:** Next.js, React, Svelte, Tailwind CSS, Flutter, Electron, MapLibre GL
+- **Backend & Runtimes:** Node.js, Bun, Hono, Express, Better Auth
+- **Data & Infra:** PostgreSQL, Supabase, Firebase, MongoDB, Redis, Prisma, Drizzle ORM, Docker, Playwright, Vitest
+- **Design & Motion:** Figma, Affinity, After Effects
 
-<br/>
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+---
 
-</div>
+### Connect
+
+- **Website:** [repyh.my.id](https://www.repyh.my.id/)
+- **Email:** [christianoroh9@gmail.com](mailto:christianoroh9@gmail.com)
+- **GitHub:** [@repyh](https://github.com/repyh)
