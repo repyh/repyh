@@ -10,7 +10,7 @@ Full-stack web developer and Informatics student at UPH based in Banten, Indones
 - **[SAKSI](https://github.com/repyh/saksi)** — Civic-tech platform for road infrastructure budget cross-auditing and citizen reporting in Kota Tangerang *(MIA 2026 Web in Action Top 10 Finalist)*.
 - **[Potokuadrat](https://github.com/repyh/potokuadrat)** — Self-hosted client photo gallery backed by Google Drive, built with Next.js, PostgreSQL, and Drizzle ORM.
 - **[Railgun](https://github.com/railgun-discord/railgun)** — Visual node-based desktop application for building Discord bots without boilerplate.
-- **Pikacord** — Pokémon adventure & battle Discord bot powered by `discord.js`, `@pkmn/sim`, Canvas, and MongoDB.
+- **[Pikacord](https://top.gg/bot/1354784313773916160)** — Pokémon adventure & battle Discord bot powered by `discord.js`, `@pkmn/sim`, Canvas, and MongoDB.
 - **[Pikacord Website](https://pikacord.repyh.my.id)** — Web companion, Pokédex, and battle interface built with Next.js, NextAuth, and MongoDB.
 
 ---
