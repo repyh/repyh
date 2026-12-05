@@ -28,5 +28,5 @@ Full-stack web developer and Informatics student at UPH based in Banten, Indones
 ### Connect
 
 - **Website:** [repyh.my.id](https://www.repyh.my.id/)
-- **Email:** [christianoroh9@gmail.com](mailto:christianoroh9@gmail.com)
+- **Email:** [hello@repyh.my.id](mailto:hello@repyh.my.id)
 - **GitHub:** [@repyh](https://github.com/repyh)
